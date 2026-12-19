@@ -1,8 +1,8 @@
 # Besiege Sound Blocks
 
-<img src="SoundBlocks/Resources/SoundBlocks.png" alt="thumbnail" width="200" align="right">
+<img src="SoundBlocks/Resources/SoundBlocks.png" alt="Besiege Sound Blocks mod logo" width="200" align="right">
 
-A block that plays sounds, in [Besiege](https://store.steampowered.com/app/346010/Besiege/).
+A block that plays sounds, a mod for [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 
 Pick a clip, map a key, and it plays. Beyond that the block is about *how* it
 plays: hold or toggle, one-shot or looping, pitched by the game's slow-motion,
