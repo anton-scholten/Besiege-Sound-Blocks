@@ -12,6 +12,8 @@ with distance. Set it on fire and it winds up and dies like a real speaker.
 Multiplayer works — everyone hears everyone's blocks. Custom sounds don't travel,
 so only players who have the same files hear those.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1493925387)**
+
 <br clear="right">
 
 ## Install
